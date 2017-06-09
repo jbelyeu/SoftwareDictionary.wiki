@@ -7,6 +7,5 @@ git clone https://github.com/isovic/racon.git  && cd racon && make modules && ma
 Running: Example from PoreCampUSA 2017:
 ```
 minimap -t8 reads.fa AllJesterKing.fastq > reminimap.paf
- 
 /usr/local/racon/bin/racon AllJesterKing.fastq reminimap.paf reads.fa consensus.fa > racon.out
 ```
