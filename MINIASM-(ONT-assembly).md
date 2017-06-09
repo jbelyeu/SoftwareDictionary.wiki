@@ -3,7 +3,7 @@
 **Installation**: Available from [miniasm](https://github.com/lh3/miniasm) repo. 
 `git clone https://github.com/lh3/miniasm && (cd miniasm && make)`
 
-**Running**: The following is an example from PoreCampUSA. We map the reads against each other with minimap, assembly contigs, convert the assembled reads from gfa to fa with awk, and remap the reads to the assembly.
+**Running**: The following is an example from PoreCampUSA 2017. We map the reads against each other with minimap, assembly contigs, convert the assembled reads from gfa to fa with awk, and remap the reads to the assembly.
 ```
 minimap -Sw5 -L100 -m0 -t8 AllJesterKing.fastq AllJesterKing.fastq | gzip -1 > reads.paf.gz
 
